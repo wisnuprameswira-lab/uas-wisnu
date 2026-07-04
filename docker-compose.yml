@@ -1,0 +1,21 @@
+version: "3.9"
+
+services:
+  web:
+    container_name: 251572010024-soal-1c
+
+    build:
+      context: .
+      args:
+        SITE_NAME: "Wisnu Web"
+        TAGLINE: "Website Portfolio & Project Cloud Computing"
+        LAUNCH_DATE: "17 Agustus 2026"
+        OWNER_NAME: "Wisnu Prameswira Jati"
+        CONTACT_EMAIL: "251572010024@student.unsika.ac.id"
+        RUNTIME_ENV: "production"
+
+    environment:
+      RUNTIME_ENV: "production"
+
+    ports:
+      - "8080:80"
